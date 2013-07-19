@@ -1,8 +1,3 @@
-**NOTE: Empty rule checking implementation is currently under development**
-
-***
-
-
 
 Follow the links to get more information:
 
@@ -13,3 +8,5 @@ Follow the links to get more information:
 [System usage] (https://github.com/iensen/sparc_paper/wiki/System-usage)
 
 [List of changes] (https://github.com/iensen/sparc_paper/wiki/Changes)
+
+Please email all bugs, comments and suggestions to evgenii.balai[at]ttu.edu.
