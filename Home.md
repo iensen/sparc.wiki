@@ -4,6 +4,6 @@ Follow the links to get more information:
 
 [Program examples](https://github.com/iensen/sparc_paper/wiki/Program-Examples)
 
-[List of changes] (https://github.com/iensen/sparc_paper/wiki/Changes)
+[List of changes] (https://github.com/iensen/sparc/wiki/Change-History)
 
 Please email all bugs, comments and suggestions to evgenii.balai[at]ttu.edu.
