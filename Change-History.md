@@ -15,4 +15,7 @@ Add CLP based algorithm to detect warnings for empty rules.
 ### Version 2.25
 Add queries.
 
+### Version 2.26
+Add exit command. Pass --shift option to clingo by default. Remove support of modules. Fix bug with -solveropts options.
+
 ***
