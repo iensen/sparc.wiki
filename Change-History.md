@@ -19,3 +19,8 @@ Add queries.
 Add exit command. Pass --shift option to clingo by default. Remove support of modules. Fix bug with -solveropts option.
 
 ***
+
+### Version 2.27
+Add negative queries. Fix bug with queries about records.
+
+***
