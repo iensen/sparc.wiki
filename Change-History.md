@@ -24,3 +24,12 @@ Add exit command. Pass --shift option to clingo by default. Remove support of mo
 Add negative queries. Fix bug with queries about records.
 
 ***
+
+### Version 2.28
+Add restrictions on relational atoms. Automatically add #nat to the body of the rule when necessary.
+
+***
+
+### Version 2.29
+Add the support of arithmetic expressions of arbitrary depth (e.g, p(X*X*X*X+1)).
+***
