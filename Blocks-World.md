@@ -63,3 +63,4 @@ yes
 At step 0 an action put(b2,2) occured. As an effect of the action block b2 turned up to be on table at step 1.
 The first two queries check this scenario.
 The last query contains a type error: on(t,t) does not belong to the sort "fluent".
+(see the [book](http://redwood.cs.ttu.edu/~mgelfond/FALL-2012/book.pdf) by Michael Gelfond and Yulia Kahl for details).
