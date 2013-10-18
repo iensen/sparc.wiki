@@ -1,8 +1,8 @@
 This page contains a number of SPARC programs together with their translation to ASP and corresponding query sessions.
 
-1. Blocks world (see the book By Michael Gelfond and Yulia Kahl for details).
+1. Blocks world (see the [book](http://redwood.cs.ttu.edu/~mgelfond/FALL-2012/book.pdf)by Michael Gelfond and Yulia Kahl for details).
 
-'''prolog
+```prolog
 #maxint=1000.
 sorts
 #block=[b][0..7].
@@ -10,6 +10,7 @@ sorts
 #fluent=on(#block(X),#location(Y)):X!=Y.
 #action=put(#block(X),#location(Y)):X!=Y.
 #step=0..2.
+
 predicates
 holds(#fluent,#step).
 occurs(#action,#step).
@@ -47,5 +48,5 @@ holds(F,I+1) :- holds(F,I), not -holds(F,I+1).
 %some actions:
 occurs(put(b2,t),0).
 occurs(put(b7,b2),1).
-''' 
+```
 
