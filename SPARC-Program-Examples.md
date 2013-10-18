@@ -1,6 +1,6 @@
 1. Blocks World (see the [book](http://redwood.cs.ttu.edu/~mgelfond/FALL-2012/book.pdf) by Michael Gelfond and Yulia Kahl for details).
 
-```prolog 
+```java
 #maxint=1000.
 sorts
 #block=[b][0..7].
