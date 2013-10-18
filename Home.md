@@ -4,7 +4,7 @@ Follow the links to get more information:
 
 [Executable jar file] (https://github.com/iensen/sparc/blob/master/sparc.jar?raw=true)
 
-[Program examples](https://github.com/iensen/sparc_paper/wiki/Program-Examples)
+[Program examples](https://github.com/iensen/sparc/wiki/SPARC-Program-Examples)
 
 [Change History] (https://github.com/iensen/sparc/wiki/Change-History)
 
