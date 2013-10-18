@@ -49,7 +49,7 @@ occurs(put(b7,b2),1).
 
 The corresponding translation to ASP can be found [here](https://github.com/iensen/sparc/blob/master/test/programs/blocks.asp)
 
-A sample query session is shown below
+A sample query session is shown below.
 ```java
 iensen@iensen-OptiPlex-755:~/sparcSCRIPT$ java -jar sparc.jar blocks.sp
 SPARC  V2.29.3
@@ -63,5 +63,5 @@ yes
 ```
 At step 0 an action put(b2,2) occured. As an effect of the action block b2 turned up to be on table at step 1.
 The first two queries check this scenario.
-The last query contains a type error: on(t,t) does not belong to the sort "fluent"
+The last query contains a type error: on(t,t) does not belong to the sort "fluent".
  
