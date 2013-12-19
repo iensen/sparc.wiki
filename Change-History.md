@@ -35,3 +35,9 @@ Add restrictions on relational atoms. Automatically add #nat to the body of the 
 ### Version 2.29
 Add the support of arithmetic expressions of arbitrary depth (e.g, p(X*X*X*X+1)).
 ***
+### Version 2.32
+Fix synchronization issues between stderr and stdout readers.
+***
+### Version 2.33
+Add range check for integer constants inside program rules.
+***
