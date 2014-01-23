@@ -23,11 +23,6 @@ rules
 
 Answer sets can be computed as follows:
 ```java
-iensen@iensen-OptiPlex-755:~/sparc_project$ java -jar sparc.jar -solver clingo regions.sp
-SPARC  V2.36
-program translated
-?- ^Z
-[2]+  Stopped                 java -jar sparc.jar -solver clingo regions.sp
 iensen@iensen-OptiPlex-755:~/sparc_project$ java -jar sparc.jar -solver clingo regions.sp -A
 SPARC  V2.36
 program translated
