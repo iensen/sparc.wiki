@@ -1,3 +1,9 @@
+### Version 2.37
+Fix issue occurred when passing options "1"(for clingo), n=1(for dlv) to the solver.
+Fix incorrect parsing of errors and warnings from clingo 4.2.
+***
+
+
 ### Version 2.22
 Fix bugs with type errors detection, add [example programs](https://github.com/iensen/sparc_paper/tree/master/test/errors) for each type of type error.
 
