@@ -1,3 +1,7 @@
+### Version 2.38
+Disallow queries for inconsistent programs.
+***
+
 ### Version 2.37
 Fix issue occurred when passing options "1"(for clingo), n=1(for dlv) to the solver.
 
