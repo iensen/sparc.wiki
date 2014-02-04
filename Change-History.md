@@ -1,5 +1,6 @@
 ### Version 2.37
 Fix issue occurred when passing options "1"(for clingo), n=1(for dlv) to the solver.
+
 Fix incorrect parsing of errors and warnings from clingo 4.2.
 ***
 
