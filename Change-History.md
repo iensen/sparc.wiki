@@ -1,4 +1,8 @@
 ### Version 2.38
+Fix the error occurred when predicate and sort name (excluding pound sign) are the same.
+***
+
+### Version 2.38
 Disallow queries for inconsistent programs.
 ***
 
