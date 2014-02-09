@@ -1,4 +1,4 @@
-### Version 2.38
+### Version 2.39
 Fix the error occurred when predicate and sort name (excluding pound sign) are the same.
 ***
 
