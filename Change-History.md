@@ -1,3 +1,9 @@
+### Version 2.40
+Allow set expressions containing definitions of records.
+Fix translation of programs containing sorts starting from an aggregate name.
+Fix problems occurred when the argument -A is passed and answer sets are filter with -filter/-pfilter options. 
+***
+
 ### Version 2.39
 Fix the error occurred when predicate and sort name (excluding pound sign) are the same.
 ***
