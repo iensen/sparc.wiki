@@ -1,6 +1,6 @@
 Follow the links to get more information:
 
-[SPARC user manual](https://rawgithub.com/iensen/sparc/master/sparc.jar)
+[SPARC user manual](https://github.com/iensen/sparc/blob/master/User_Manual/Sparc_Manual.pdf?raw=true)
 
 [SPARC system] (https://github.com/iensen/sparc/blob/master/sparc.jar?raw=true)
 
