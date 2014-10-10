@@ -20,7 +20,7 @@ Please email all bugs, comments and suggestions to evgenii.balai[at]ttu.edu.
 </p>
 
 <p align="center">
- <img src="http://www.nsf.gov/images/logos/nsf1.jpg/" >
- <img src="http://www.w3schools.com/images/w3schools_green.jpg"> 
+ <img src="http://www.nsf.gov/images/logos/nsf1.jpg" >
+
 </p>
  ![123](http://www.nsf.gov/images/logos/nsf1.jpg) 
