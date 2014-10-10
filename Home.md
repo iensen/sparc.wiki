@@ -20,6 +20,6 @@ Please email all bugs, comments and suggestions to evgenii.balai[at]ttu.edu.
 </p>
 
 <p align="center">
- <img http://www.nsf.gov/images/logos/nsf1.jpg/>
+ <img src="http://www.nsf.gov/images/logos/nsf1.jpg/">
  ![123](http://www.nsf.gov/images/logos/nsf1.jpg) 
 </p>
