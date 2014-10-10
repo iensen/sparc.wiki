@@ -12,8 +12,9 @@ Follow the links to get more information:
 
 
 
-Please email all bugs, comments and suggestions to evgenii.balai[at]ttu.edu.
+Please email all found errors, comments and suggestions to evgenii.balai[at]ttu.edu.
 
+ \noalign{\vskip 3in}    
 
 <p align="center">
  This work was partially supported by NSF grant IIS-1018031. 
