@@ -1,3 +1,6 @@
+### Version 2.45
+Fix incorrect error messages for unrestricted local variables
+
 ### Version 2.40
 Allow set expressions containing definitions of records.
 
