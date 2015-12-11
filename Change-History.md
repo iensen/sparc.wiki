@@ -1,3 +1,6 @@
+### Version 2.47
+Add display section
+
 ### Version 2.45
 Fix incorrect error messages for unrestricted local variables
 
