@@ -1,5 +1,6 @@
 ### Version 2.50
 Add option --disable-empty-sort-check to disable checking of sorts for emptiness by SPARC.
+
 Add an optimization for grounding of certain programs which have sorts consisting from records. 
 
 ### Version 2.47
