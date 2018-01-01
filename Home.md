@@ -12,7 +12,7 @@ Follow the links to get more information:
 
 
 
-Please email all found errors, comments and suggestions to evgenii.balai[at]ttu.edu.
+Please email all found errors, comments and suggestions to evgenii.balai[at]gmail.com.
 
 <br/>
 <p align="center">
