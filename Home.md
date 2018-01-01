@@ -2,13 +2,13 @@ Follow the links to get more information:
 
 [SPARC user manual](https://github.com/iensen/sparc/blob/master/User_Manual/Sparc_Manual.pdf?raw=true)
 
-[SPARC system] (https://rawgithub.com/iensen/sparc/master/sparc.jar)
+[SPARC system](https://rawgithub.com/iensen/sparc/master/sparc.jar)
 
 [SPARC program examples](https://github.com/iensen/sparc/wiki/SPARC-Program-Examples)
 
 [Publications on SPARC](https://github.com/iensen/sparc/wiki/SPARC-Publications)
 
-[Change History] (https://github.com/iensen/sparc/wiki/Change-History)
+[Change History](https://github.com/iensen/sparc/wiki/Change-History)
 
 
 
