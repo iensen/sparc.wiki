@@ -1,4 +1,4 @@
-### Version 2.53
+### Version 2.54
 Add option -print-signature that allows to output the signature of a program in Json Format.
 
 ### Version 2.53
