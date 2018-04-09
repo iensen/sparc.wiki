@@ -1,3 +1,9 @@
+### Version 2.53
+Add option -print-signature that allows to output the signature of a program in Json Format.
+
+### Version 2.53
+Make Cr-rules work with clingo (5+) and make clingo the default solver.
+
 ### Version 2.50
 Add option --disable-empty-sort-check to disable checking of sorts for emptiness by SPARC.
 
