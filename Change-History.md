@@ -1,3 +1,6 @@
+### Version 2.56
+Add option -n that allows to display certain number of answer sets.
+
 ### Version 2.54
 Add option -print-signature that allows to output the signature of a program in Json Format.
 
